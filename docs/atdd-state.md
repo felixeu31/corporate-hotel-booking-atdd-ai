@@ -14,5 +14,5 @@
 
 ## Double Loop
 
-- **Outer loop (Acceptance):** NOT STARTED
+- **Outer loop (Acceptance):** RED — test doesn't compile (Given/Then DSL missing)
 - **Inner loop (Unit):** NOT STARTED
