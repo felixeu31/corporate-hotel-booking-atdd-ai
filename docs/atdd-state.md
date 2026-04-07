@@ -15,4 +15,4 @@
 ## Double Loop
 
 - **Outer loop (Acceptance):** RED — compiles, fails with 404 (endpoints missing)
-- **Inner loop (Unit):** use case test RED — AddHotelUseCase, IHotelRepository, InMemoryHotelRepository, Hotel missing
+- **Inner loop (Unit):** use case test GREEN — review refactoring
