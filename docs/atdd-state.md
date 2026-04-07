@@ -14,5 +14,5 @@
 
 ## Double Loop
 
-- **Outer loop (Acceptance):** RED — test doesn't compile (Given/Then DSL missing)
-- **Inner loop (Unit):** NOT STARTED
+- **Outer loop (Acceptance):** RED — compiles, fails with 404 (endpoints missing)
+- **Inner loop (Unit):** NOT STARTED — next: controller test
