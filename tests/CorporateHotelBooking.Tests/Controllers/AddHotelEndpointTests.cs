@@ -1,23 +1,35 @@
-using CorporateHotelBooking.Api.Endpoints;
+using System.Net;
+using System.Net.Http.Json;
 using CorporateHotelBooking.Api.UseCases;
 using FluentAssertions;
-using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
 using Xunit;
 
 namespace CorporateHotelBooking.Tests.Controllers;
 
-public class AddHotelEndpointTests
+public class AddHotelEndpointTests : IClassFixture<WebApplicationFactory<Program>>
 {
-    [Fact]
-    public void ReturnsCreatedWhenHotelIsAdded()
+    private readonly IAddHotelUseCase _useCase = Substitute.For<IAddHotelUseCase>();
+    private readonly HttpClient _client;
+
+    public AddHotelEndpointTests(WebApplicationFactory<Program> factory)
     {
-        var useCase = Substitute.For<IAddHotelUseCase>();
+        _client = factory.WithWebHostBuilder(builder =>
+            builder.ConfigureServices(services =>
+                services.AddSingleton(_useCase)))
+            .CreateClient();
+    }
+
+    [Fact]
+    public async Task ReturnsCreatedWhenHotelIsAdded()
+    {
         var hotelId = Guid.NewGuid();
 
-        var result = AddHotelEndpoint.Handle(hotelId, "Hotel One", useCase);
+        var response = await _client.PostAsJsonAsync("/hotels", new { hotelId, hotelName = "Hotel One" });
 
-        result.Should().BeOfType<Created>();
-        useCase.Received().Execute(hotelId, "Hotel One");
+        response.StatusCode.Should().Be(HttpStatusCode.Created);
+        _useCase.Received().Execute(hotelId, "Hotel One");
     }
 }
