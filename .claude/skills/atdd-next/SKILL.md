@@ -26,14 +26,15 @@ Determina y propone el siguiente paso del double loop.
 - Puede no compilar -- es normal en el primer paso
 
 ### Si hay acceptance test en RED y estamos en el inner loop:
-- Seguir el orden Outside-In:
-  1. Controller test RED -> GREEN
-  2. Use Case test RED -> GREEN
-  3. Domain test RED -> GREEN (SOLO si hay combinatoria)
-  4. Integration test RED -> GREEN (SOLO si es necesario)
+- Seguir el orden Outside-In, con RED -> GREEN -> REFACTOR en cada nivel:
+  1. Controller test RED -> GREEN -> REFACTOR
+  2. Use Case test RED -> GREEN -> REFACTOR
+  3. Domain test RED -> GREEN -> REFACTOR (SOLO si hay combinatoria)
+  4. Integration test RED -> GREEN -> REFACTOR (SOLO si es necesario)
+- Despues de cada GREEN, SIEMPRE pararse a revisar si hay oportunidades de refactoring antes de avanzar al siguiente nivel. Proponer al usuario lo que se ve (puede ser "nada que refactorizar, avanzamos"). El ciclo TDD es RED-GREEN-REFACTOR, no RED-GREEN-siguiente.
 
 ### Si el acceptance test acaba de pasar a GREEN:
-- Proponer refactoring opportunities
+- Proponer refactoring opportunities (revision global del journey completo)
 - NO anadir funcionalidad nueva
 
 ## Actualizacion de CLAUDE.md
