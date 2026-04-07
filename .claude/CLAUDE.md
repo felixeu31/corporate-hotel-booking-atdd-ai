@@ -8,6 +8,27 @@ Proceso: skill `/atdd-methodology`
 Para empezar: `/atdd-init`
 Para continuar: `/atdd-next`
 
-<!-- Este fichero se va rellenando a medida que avanza el proceso -->
-<!-- /atdd-init anade stack, estructura, como ejecutar tests -->
-<!-- /atdd-next anade decisiones de diseno y convenciones -->
+## Stack
+
+- .NET 10 / C# — ASP.NET Core Minimal APIs
+- Testing: xUnit v3 + FluentAssertions + NSubstitute
+- Acceptance: Microsoft.AspNetCore.Mvc.Testing (TestServer in-memory)
+- Central Package Management (Directory.Packages.props)
+- Directory.Build.props (NoWarn tech debt backlog)
+- .editorconfig
+- SLNX solution (SDK-style)
+
+## Estructura
+
+```
+src/CorporateHotelBooking.Api/        # Minimal API
+tests/CorporateHotelBooking.Tests/    # Acceptance + Unit tests
+docs/                                  # Kata spec, ATDD state
+```
+
+## Comandos
+
+```bash
+dotnet build CorporateHotelBooking.slnx
+dotnet test CorporateHotelBooking.slnx
+```

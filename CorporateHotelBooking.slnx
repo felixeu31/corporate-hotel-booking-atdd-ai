@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/CorporateHotelBooking.Api/CorporateHotelBooking.Api.csproj" />
+  <Project Path="tests/CorporateHotelBooking.Tests/CorporateHotelBooking.Tests.csproj" />
+</Solution>
