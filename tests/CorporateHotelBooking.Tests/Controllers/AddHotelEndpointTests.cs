@@ -1,5 +1,6 @@
 using System.Net;
 using System.Net.Http.Json;
+using CorporateHotelBooking.Api.Domain;
 using CorporateHotelBooking.Api.UseCases;
 using FluentAssertions;
 using Microsoft.AspNetCore.Mvc.Testing;
@@ -30,6 +31,6 @@ public class AddHotelEndpointTests : IClassFixture<WebApplicationFactory<Program
         var response = await _client.PostAsJsonAsync("/hotels", new { hotelId, hotelName = "Hotel One" });
 
         response.StatusCode.Should().Be(HttpStatusCode.Created);
-        _useCase.Received().Execute(hotelId, "Hotel One");
+        _useCase.Received().Execute(new HotelId(hotelId), "Hotel One");
     }
 }

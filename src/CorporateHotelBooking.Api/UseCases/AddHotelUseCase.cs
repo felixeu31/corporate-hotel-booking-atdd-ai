@@ -5,7 +5,7 @@ namespace CorporateHotelBooking.Api.UseCases;
 
 public class AddHotelUseCase(IHotelRepository hotelRepository) : IAddHotelUseCase
 {
-    public void Execute(Guid hotelId, string hotelName)
+    public void Execute(HotelId hotelId, string hotelName)
     {
         hotelRepository.Save(new Hotel(hotelId, hotelName));
     }

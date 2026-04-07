@@ -1,3 +1,4 @@
+using CorporateHotelBooking.Api.Domain;
 using CorporateHotelBooking.Api.UseCases;
 
 namespace CorporateHotelBooking.Api.Endpoints;
@@ -10,7 +11,7 @@ public static class AddHotelEndpoint
     {
         app.MapPost("/hotels", (Request request, IAddHotelUseCase useCase) =>
         {
-            useCase.Execute(request.HotelId, request.HotelName);
+            useCase.Execute(new HotelId(request.HotelId), request.HotelName);
             return TypedResults.Created();
         });
     }

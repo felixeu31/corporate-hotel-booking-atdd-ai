@@ -1,3 +1,4 @@
+using CorporateHotelBooking.Api.Domain;
 using CorporateHotelBooking.Api.Repositories;
 using CorporateHotelBooking.Api.UseCases;
 using FluentAssertions;
@@ -12,7 +13,7 @@ public class AddHotelUseCaseTests
     {
         var hotelRepository = new InMemoryHotelRepository();
         var useCase = new AddHotelUseCase(hotelRepository);
-        var hotelId = Guid.NewGuid();
+        var hotelId = HotelId.New();
 
         useCase.Execute(hotelId, "Hotel One");
 

@@ -5,7 +5,7 @@ namespace CorporateHotelBooking.Api.UseCases;
 
 public class FindHotelUseCase(IHotelRepository hotelRepository) : IFindHotelUseCase
 {
-    public Hotel? Execute(Guid hotelId)
+    public Hotel? Execute(HotelId hotelId)
     {
         return hotelRepository.FindById(hotelId);
     }

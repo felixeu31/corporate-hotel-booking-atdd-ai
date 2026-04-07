@@ -1,7 +1,7 @@
 namespace CorporateHotelBooking.Api.Domain;
 
-public class Hotel(Guid id, string name)
+public class Hotel(HotelId id, string name)
 {
-    public Guid Id => id;
+    public HotelId Id => id;
     public string Name => name;
 }

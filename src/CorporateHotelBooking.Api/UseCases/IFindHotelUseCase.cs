@@ -4,5 +4,5 @@ namespace CorporateHotelBooking.Api.UseCases;
 
 public interface IFindHotelUseCase
 {
-    Hotel? Execute(Guid hotelId);
+    Hotel? Execute(HotelId hotelId);
 }

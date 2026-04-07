@@ -1,6 +1,8 @@
+using CorporateHotelBooking.Api.Domain;
+
 namespace CorporateHotelBooking.Api.UseCases;
 
 public interface IAddHotelUseCase
 {
-    void Execute(Guid hotelId, string hotelName);
+    void Execute(HotelId hotelId, string hotelName);
 }
