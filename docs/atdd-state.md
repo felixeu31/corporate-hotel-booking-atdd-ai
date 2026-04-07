@@ -15,4 +15,4 @@
 ## Double Loop
 
 - **Outer loop (Acceptance):** RED — compiles, fails with 404 (endpoints missing)
-- **Inner loop (Unit):** controller test RED — IAddHotelUseCase, AddHotelEndpoint missing
+- **Inner loop (Unit):** controller test GREEN — next: use case test

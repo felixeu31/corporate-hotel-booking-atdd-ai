@@ -1,3 +1,5 @@
+using CorporateHotelBooking.Api.Endpoints;
+using CorporateHotelBooking.Api.UseCases;
 using FluentAssertions;
 using Microsoft.AspNetCore.Http.HttpResults;
 using NSubstitute;
