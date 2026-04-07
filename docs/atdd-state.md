@@ -14,5 +14,5 @@
 
 ## Double Loop
 
-- **Outer loop (Acceptance):** RED — compiles, fails with 404 (endpoints missing)
-- **Inner loop (Unit):** use case test GREEN — review refactoring
+- **Outer loop (Acceptance):** GREEN — all 3 tests passing
+- **Inner loop (Unit):** COMPLETE — review refactoring

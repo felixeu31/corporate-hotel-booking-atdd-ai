@@ -1,5 +1,5 @@
+using CorporateHotelBooking.Api.Repositories;
 using CorporateHotelBooking.Api.UseCases;
-using CorporateHotelBooking.Tests.Repositories;
 using FluentAssertions;
 using Xunit;
 

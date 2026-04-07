@@ -1,7 +1,6 @@
 using CorporateHotelBooking.Api.Domain;
-using CorporateHotelBooking.Api.Repositories;
 
-namespace CorporateHotelBooking.Tests.Repositories;
+namespace CorporateHotelBooking.Api.Repositories;
 
 public class InMemoryHotelRepository : IHotelRepository
 {
