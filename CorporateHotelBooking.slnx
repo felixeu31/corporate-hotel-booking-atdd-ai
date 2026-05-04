@@ -1,4 +1,24 @@
 <Solution>
-  <Project Path="src/CorporateHotelBooking.Api/CorporateHotelBooking.Api.csproj" />
-  <Project Path="tests/CorporateHotelBooking.Tests/CorporateHotelBooking.Tests.csproj" />
+  <Folder Name="/docs/">
+    <File Path="docs/KATA.md" />
+    <File Path="docs/atdd-state.md" />
+  </Folder>
+  <Folder Name="/docs/decisions/">
+    <File Path="docs/decisions/design-decisions.md" />
+  </Folder>
+  <Folder Name="/docs/knowledge/">
+    <File Path="docs/knowledge/dotnet-project-boundaries.md" />
+  </Folder>
+  <Folder Name="/solution-items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CorporateHotelBooking.Api/CorporateHotelBooking.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CorporateHotelBooking.Tests/CorporateHotelBooking.Tests.csproj" />
+  </Folder>
 </Solution>
